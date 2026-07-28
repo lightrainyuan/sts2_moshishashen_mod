@@ -36,14 +36,15 @@ public class MyMod : PlaceholderCharacterModel
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
+        ModelDb.Card<ShuiShouYiPaoCard>(),
+        ModelDb.Card<ShuiShouYiPaoCard>(),
+        ModelDb.Card<ShuiShouYiPaoCard>(),
+        
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
-
-        ModelDb.Card<FangXuCard>(),
-        ModelDb.Card<FangXuCard>(),
+        
         ModelDb.Card<FangXuCard>(),
         ModelDb.Card<FangXuCard>(),
         ModelDb.Card<FangXuCard>(),
