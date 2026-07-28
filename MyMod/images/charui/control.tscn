@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://bdoi5l8g4ek3p"]
+
+[ext_resource type="Texture2D" uid="uid://dxnrrusdh4xyv" path="res://MyMod/images/charui/bg.png" id="1_ylt76"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+scale = Vector2(1e-05, 1e-05)
+size_flags_stretch_ratio = 0.0
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Icon" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Bg" type="CPUParticles2D" parent="."]
+position = Vector2(143500020, 81000010)
+texture = ExtResource("1_ylt76")
+lifetime = 0.01

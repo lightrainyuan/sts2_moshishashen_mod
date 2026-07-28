@@ -1,0 +1,16 @@
+{
+  "MYMOD-MY_MOD.aromaPrinciple": "Lore",
+  "MYMOD-MY_MOD.banter.alive.endTurnPing": "Co-op hurry up end turn ping message",
+  "MYMOD-MY_MOD.banter.dead.endTurnPing": "...",
+  "MYMOD-MY_MOD.cardsModifierDescription": "__ cards will now appear in rewards and shops.",
+  "MYMOD-MY_MOD.cardsModifierTitle": "__ Cards",
+  "MYMOD-MY_MOD.description": "Character Selection\nScreen Description",
+  "MYMOD-MY_MOD.eventDeathPrevention": "Co-op survival line",
+  "MYMOD-MY_MOD.goldMonologue": "Line spoken when obtaining a large amount of gold",
+  "MYMOD-MY_MOD.possessiveAdjective": "his/her/its",
+  "MYMOD-MY_MOD.pronounObject": "him/her/it",
+  "MYMOD-MY_MOD.pronounPossessive": "his/hers/its",
+  "MYMOD-MY_MOD.pronounSubject": "he/she/it",
+  "MYMOD-MY_MOD.title": "The MyMod",
+  "MYMOD-MY_MOD.titleObject": "The MyMod"
+}

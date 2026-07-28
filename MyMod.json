@@ -1,0 +1,14 @@
+﻿{
+  "id": "MyMod",
+  "name": "末世杀神",
+  "author": "随风888",
+  "description": "快速通关模组，让你成为不败杀神。",
+  "version": "v0.0.0",
+  "min_game_version": "0.107.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {"id": "BaseLib", "min_version": "3.3.8"}
+  ],
+  "affects_gameplay": true
+}
