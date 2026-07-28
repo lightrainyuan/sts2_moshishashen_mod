@@ -7,6 +7,9 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
 
+using MyMod.MyModCode.Cards;
+
+
 namespace MyMod.MyModCode.Character;
 
   
@@ -23,16 +26,16 @@ public class MyMod : PlaceholderCharacterModel
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<StrikeIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>(),
-        ModelDb.Card<DefendIronclad>()
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>()
     ];
 
     public override IReadOnlyList<RelicModel> StartingRelics =>
