@@ -8,6 +8,12 @@ using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Relics;
 
 using MyMod.MyModCode.Cards;
+using BaseLib.Hooks;
+using BaseLib.Utils;
+using BaseLib.Common.Rewards;
+using MegaCrit.Sts2.Core.Entities.Players;
+using MegaCrit.Sts2.Core.Rewards;
+using MegaCrit.Sts2.Core.Factories;
 
 
 namespace MyMod.MyModCode.Character;
@@ -16,13 +22,17 @@ namespace MyMod.MyModCode.Character;
   
 public class MyMod : PlaceholderCharacterModel
 {
-    public const string CharacterId = "末世杀神";
+    public const string CharacterId = "moshishashen";
 
     public static readonly Color Color = new("ffffff");
+
+    
 
     public override Color NameColor => Color;
     public override CharacterGender Gender => CharacterGender.Neutral;
     public override int StartingHp => 99999;
+    
+    
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
@@ -31,11 +41,14 @@ public class MyMod : PlaceholderCharacterModel
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
+
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>()
+        ModelDb.Card<KillAllCard>(),
+
+        
     ];
 
     public override IReadOnlyList<RelicModel> StartingRelics =>

@@ -8,17 +8,18 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models.CardPools;
+using BaseLib.Cards;
+using MyMod.MyModCode.Character;
 
 namespace MyMod.MyModCode.Cards;
 
-[Pool(typeof(ColorlessCardPool))]
+[Pool(typeof(MyModCardPool))]
 public class KillAllCard() : MyModCard(0, CardType.Attack,
     CardRarity.Basic, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
     
-    //卡牌稀有度
-    private const CardRarity rarity = CardRarity.Rare;
+    
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

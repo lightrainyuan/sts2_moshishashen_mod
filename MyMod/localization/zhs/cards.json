@@ -1,5 +1,11 @@
 {
 
   "MYMOD-KILL_ALL_CARD.description": "天地寂灭",
-  "MYMOD-KILL_ALL_CARD.title": "天地寂灭"
+  "MYMOD-KILL_ALL_CARD.title": "天地寂灭",
+  "MYMOD-KILL_ALL_CARD2.description": "",
+  "MYMOD-KILL_ALL_CARD2.title": "KillAllCard2",
+  "MYMOD-KILL_ALL_CARD4.description": "",
+  "MYMOD-KILL_ALL_CARD4.title": "KillAllCard4",
+  "MYMOD-KILL_ALL_CARD3.description": "",
+  "MYMOD-KILL_ALL_CARD3.title": "KillAllCard3"
 }
