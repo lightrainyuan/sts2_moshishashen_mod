@@ -33,7 +33,10 @@ public class KillAllCard() : MyModCard(0, CardType.Attack,
             {
                 #pragma warning disable CS4014
                 Log.Debug("这里执行了循环");
-                DamageCmd.Attack(99999)
+                Random rand = new Random();
+                int num = rand.Next(1, 999); 
+
+                DamageCmd.Attack(num)
                     .FromCard(this)
                     .Targeting(enemy)
                     .Execute(choiceContext);

@@ -42,11 +42,11 @@ public class MyMod : PlaceholderCharacterModel
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
 
-        ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<FangXuCard>(),
+        ModelDb.Card<FangXuCard>(),
+        ModelDb.Card<FangXuCard>(),
+        ModelDb.Card<FangXuCard>(),
+        ModelDb.Card<FangXuCard>(),
 
         
     ];
