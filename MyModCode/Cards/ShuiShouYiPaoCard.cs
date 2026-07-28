@@ -16,7 +16,7 @@ namespace MyMod.MyModCode.Cards;
 
 [Pool(typeof(MyModCardPool))]
 public class ShuiShouYiPaoCard() : MyModCard(0,
-    CardType.Attack, CardRarity.Ancient,
+    CardType.Power, CardRarity.Ancient,
     TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
