@@ -30,24 +30,24 @@ public class MyMod : PlaceholderCharacterModel
 
     public override Color NameColor => Color;
     public override CharacterGender Gender => CharacterGender.Neutral;
-    public override int StartingHp => 99999;
+    public override int StartingHp => 168;
     
     
 
     public override IEnumerable<CardModel> StartingDeck =>
     [
-        ModelDb.Card<ShuiShouYiPaoCard>(),
-        ModelDb.Card<ShuiShouYiPaoCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<KillAllCard>(),
         ModelDb.Card<ShuiShouYiPaoCard>(),
         
-        ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<FangXuCard>(),
+        ModelDb.Card<FangXuCard>(),
         
-        ModelDb.Card<FangXuCard>(),
-        ModelDb.Card<FangXuCard>(),
-        ModelDb.Card<FangXuCard>(),
+        ModelDb.Card<ShuiShouYiPaoCard>(),
 
         
     ];

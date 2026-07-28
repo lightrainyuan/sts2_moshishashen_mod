@@ -10,16 +10,19 @@ using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models.CardPools;
 using BaseLib.Cards;
 using MyMod.MyModCode.Character;
-
+using MyMod.MyModCode.Extensions;
 namespace MyMod.MyModCode.Cards;
 
 [Pool(typeof(MyModCardPool))]
 public class KillAllCard() : MyModCard(0, CardType.Attack,
-    CardRarity.Basic, TargetType.AllEnemies)
+    CardRarity.Ancient, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
     
     
+    public override string CustomPortraitPath => $"tiandijimie.png".BigCardImagePath();
+    public override string PortraitPath =>  $"tiandijimie.png".BigCardImagePath();
+    public override string BetaPortraitPath =>  $"tiandijimie.png".BigCardImagePath();
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

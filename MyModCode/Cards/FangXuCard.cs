@@ -7,15 +7,18 @@ using MyMod.MyModCode.Cards;
 using MyMod.MyModCode.Character;
 
 using MegaCrit.Sts2.Core.ValueProps;
-
+using MyMod.MyModCode.Extensions;
 namespace MyMod.MyModCode.Cards;
 
 [Pool(typeof(MyModCardPool))]
 public class FangXuCard() : MyModCard(0, CardType.Skill,
-    CardRarity.Basic, TargetType.Self)
+    CardRarity.Ancient, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
 
+    public override string CustomPortraitPath => $"jianruopanshi.png".BigCardImagePath();
+    public override string PortraitPath =>  $"jianruopanshi.png".BigCardImagePath();
+    public override string BetaPortraitPath =>  $"jianruopanshi.png".BigCardImagePath();
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
