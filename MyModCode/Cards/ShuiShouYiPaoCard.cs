@@ -2,6 +2,7 @@
 using Godot;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
@@ -29,28 +30,25 @@ public class ShuiShouYiPaoCard() : MyModCard(0,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await PowerCmd.Apply<ForbiddenGrimoirePower>(choiceContext, base.Owner.Creature, 10m, base.Owner.Creature, this);
+        //await PowerCmd.Apply<ForbiddenGrimoirePower>(choiceContext, base.Owner.Creature, 10m, base.Owner.Creature, this);
         //丢弃手中所有指定卡牌
         //1、获取手中所有卡牌
         GD.Print("日志里有吗？");
 
-        // var myCardPool = ModelDb.AllCards;
+        var player = Owner;
         
-        
-
+        //手牌集合
+        var cards = player.Piles.ElementAt()
+        GD.Print(cards.ToString());
         // 3. 遍历打印测试
-        // foreach (var card in myCardPool)
-        // {
-        //     // 处理单张卡牌
-        //     if (card.CanPlay() == false)
-        //     {
-        //         
-        //     }
-        //     GD.Print(card.ToString());
-        // }
+        foreach (var card in cards)
+        {
+            
+            GD.Print(card.ToString());
+        }
 
 
-        
+
 
     }
     

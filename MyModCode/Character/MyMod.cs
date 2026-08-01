@@ -40,8 +40,8 @@ public class MyMod : PlaceholderCharacterModel
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
         ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
-        ModelDb.Card<KillAllCard>(),
+        ModelDb.Card<QianShiAiRen>(),
+        ModelDb.Card<QianShiAiRen>(),
         ModelDb.Card<ShuiShouYiPaoCard>(),
         
         ModelDb.Card<FangXuCard>(),
