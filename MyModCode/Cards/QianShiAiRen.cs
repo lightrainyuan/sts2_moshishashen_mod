@@ -12,8 +12,8 @@ using MyMod.MyModCode.Extensions;
 namespace MyMod.MyModCode.Cards;
 
  //前世爱人,帮助移除敌人全部buff
-public class QianShiAiRen() : MyModCard(0, CardType.Power,
-    CardRarity.Ancient, TargetType.Self)
+public class QianShiAiRen() : MyModCard(0, CardType.Status,
+    CardRarity.Ancient, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
     
@@ -38,20 +38,27 @@ public class QianShiAiRen() : MyModCard(0, CardType.Power,
         {
             hp = (player.Creature.CurrentHp) / 2;
         }
-
+        
+        //定义的减血动画
         var selfDamage = new DamageVar(hp,ValueProp.Move);
         
         await CreatureCmd.Damage(choiceContext,player.Creature,selfDamage,player.Creature);
         
+        //不建议使用这种写法，不显示动画
         //player.Creature.LoseHpInternal( hp,ValueProp.Move);
         
         if (CombatState != null && CombatState.Enemies.Count > 0)
         {
             await base.OnPlay(choiceContext, play);
+            
             foreach (var enemy in CombatState.Enemies)
             {
+                //敌人全部增益效果移除
                 enemy.RemoveAllPowersInternalExcept(null);
             }
+            //当前战斗卡牌，包括全部
+            //CombatState.Players[0].Deck.Cards. CreateVisuals
+            //player.
         }
     }
 
